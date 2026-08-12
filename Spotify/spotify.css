@@ -1,0 +1,268 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+}
+nav{
+    /* border: 2px solid purple; */
+    height: 75px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+nav div{
+    /* border: 2px solid red; */
+    width: 25%;
+}
+nav div+div{
+    width: 45%;
+}
+nav ol{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: 600;
+}
+nav svg{
+    height: 35px;
+    fill: white;
+}
+
+nav ol>li:hover{
+    color: rgb(30,215,96);
+    cursor: pointer;
+}
+main{
+    /* border: 2px solid red; */
+    height: 530px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    background: url(./Assests/desktop-hero.jpeg) center 40% / 100% no-repeat;
+}
+main div{
+    /* border: 2px solid green; */
+    height: 320px;
+    width: 49%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+main h1{
+    font-size: 62px;
+    letter-spacing: -3px;
+    color: white;
+}
+main button{
+    /* border: 2px solid red; */
+    border: none;
+    height: 50px;
+    width: 180px;
+    border-radius: 25px;
+    background-color: white;
+    font-size: 18px;
+    font-weight: bold;
+    word-spacing: -2px;
+    border: none;
+}
+
+#sec1{
+    /* border: 2px solid black; */
+    height: 590px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+#sec1 h3{
+    font-size: 20px;
+    text-align: center;
+}
+#sec1 aside{
+    /* border: 2px solid red; */
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec1 div{
+    /* border: 2px solid; */
+    height: 320px;
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+#sec1 img{
+    height: 150px;
+}
+#sec1 p{
+    /* border: 2px solid; */
+    width: 80%;
+    line-height: 25px;
+}
+#sec2{
+    /* border: 2px solid red; */
+    height: 450px;
+    background-color: rgb(30,215,96);
+    text-align: center;
+    font-size: 25px;
+    word-spacing: -3px;
+    letter-spacing: -2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+#sec2 img{
+    /* border: 2px solid black; */
+    height: 350px;
+}
+#sec3{
+    border: 2px soild black;
+    height: 490px;
+}
+#sec3 h1{
+    text-align: center;
+    font-size: 40px;
+}
+#sec3 aside{
+    /* border: 2px solid red; */
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+#sec3 div{
+    /* border: 2px solid; */
+    width: 80%;
+
+}
+#sec3 summary{
+    height: 70px;
+    padding: 22px;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 600;
+    word-spacing: -1px;
+    border-bottom: 1px solid lightgray;
+}
+#sec3 summary:hover{
+    background-color: #f2f1f1;
+    text-decoration: underline;
+    cursor: pointer;
+}
+#sec3 p{
+    padding-left: 22px;
+    line-height: 23px;
+}
+#sec3 font{
+    color: rgb(3, 118, 3);
+    font-weight: 600;
+}
+#sec3 span{
+    float: right;
+}
+
+#sec4{
+    /* border: 2px solid red; */
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    background: url(./Assests/desktop-closing.jpeg) center 40% / 100% no-repeat;
+}
+#sec4 div{
+    /* border: 2px solid green; */
+    height: 220px;
+    width: 49%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+#sec4 h1{
+    font-size: 62px;
+    letter-spacing: -3px;
+    color: white;
+}
+#sec4 button{
+    /* border: 2px solid red; */
+    border: none;
+    height: 50px;
+    width: 180px;
+    border-radius: 25px;
+    background-color: white;
+    font-size: 18px;
+    font-weight: bold;
+    word-spacing: -2px;
+    border: none;
+}
+footer{
+    border: 2px solid;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+footer aside{
+    border-radius: 5px solid red;
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    height: 300px;
+}
+footer svg{
+    height: 30px;
+    fill: white;
+}
+footer ol{
+    list-style: none;
+    line-height: 40px;
+}
+#lastdiv{
+    /* border: 2px solid white; */
+    width: 200px;
+    height: 65px;
+}
+#lastdiv ol{
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+#lastdiv li{
+    width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        text-align: center;
+        align-content: center;
+        font-size: 25px;
+        background-color: #222326;
+        color: white;
+}
+footer ol>li:first-child{
+    color: gray;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 14px;
+}
+footer ol>li+li:hover{
+    color: rgb(30, 215, 96);
+    cursor: pointer;
+}
+
+
+
+
+
